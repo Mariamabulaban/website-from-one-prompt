@@ -32,3 +32,8 @@ Build a website called **Training 2026** using **HTML, CSS, and vanilla JavaScri
 - Start in English with `lang="en"` and `dir="ltr"`. The language button should switch to Arabic with `lang="ar"` and `dir="rtl"`. In Arabic, move the sidebar to the right, reverse the two animation panels, and mirror the header and text alignment. Translate all interface text, including menu items, headings, descriptions, buttons, updates, and the footer. Preserve the sidebar width and any added updates when switching languages.
 - Deliver complete `index.html`, `style.css`, and `script.js` files, an `assets/` folder containing the heart model, and short Live Server instructions.
 - Before delivery, test repeated additions and clearing, resizing the sidebar in both languages, switching languages after resizing, narrowing the browser window, and scrolling to the end of the article. Verify that the footer stays visible, the floating button stays on the divider, and both animations keep running.
+
+Student Name: Mariam Abu Laban
+ID: missing
+Evaluation:
+10/10
